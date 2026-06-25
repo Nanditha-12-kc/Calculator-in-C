@@ -1,2 +1,14 @@
-# Calculator-in-C
-A beginner friendly C project that performs basic arithmetic operations using a menu-driven calculator interface
+## Features
+-Addition
+-Subtraction
+-Multiplication
+-Division
+## Technologies Used
+-C Programming
+## How to Run
+```bash
+gcc calculator.c -o calculator
+./calculator
+```
+## Author
+Nanditha KC
